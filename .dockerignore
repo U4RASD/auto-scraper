@@ -1,0 +1,3 @@
+# Only runner.py is needed inside the sandbox image.
+*
+!runner.py

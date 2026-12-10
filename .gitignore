@@ -1,0 +1,21 @@
+# Secrets and local environment
+.env
+.venv/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS metadata
+.DS_Store
+
+# Runtime outputs
+/runs/
+/outputs/
+
+# Local agent state
+.claude/

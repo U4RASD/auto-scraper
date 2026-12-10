@@ -1,0 +1,8 @@
+beautifulsoup4
+click
+httpx
+lxml
+openai
+pytest
+python-dotenv
+python-frontmatter
